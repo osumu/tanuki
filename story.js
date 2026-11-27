@@ -740,30 +740,20 @@ function getScenario() {
         { type: "message1", image: "test.png", name: "漢字博士たぬき", text: "第二のヒント「スイ」などと読む漢字か...　一個目のヒントで他の漢字とつなげられるのは芻だけだ！動物だから「雛（ひよこ）」だ！隹はスイと読む！よし開けるぞ！" },
         { type: "message1", image: "test.png", name: "？？", text: "ガチャン" },
         { type: "message1", image: "test.png", name: "たぬき", text: "あ、あいた！じゃあ二人とも起こすか...「おーい！起きろぉ～！」" },
-        { type: "message1", image: "test.png", name: "ひよこと猫", text: "「んんん？」" },
-        { type: "message1", image: "test.png", name: "ひよこと猫", text: "「たったぬき　どうしてここに？」" },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        { type: "message1", image: "test.png", name: "ひよこ", text: "「んんん？」" },
+        { type: "message1", image: "test.png", name: "猫", text: "「たったぬき　どうしてここに？」" },
+        { type: "message1", image: "test.png", name: "たぬき", text: "「まあ、いろいろあってね...」「どうしてぼくのこと殺したの？」" },
+        { type: "message1", image: "test.png", name: "猫", text: "「ごっごごごごごごごごごごごごごごごごごごごごごごごごごごごごごごごごごごごｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇｇごめんなさい！（死者がよみがえったことに驚いている）　あっあのその天然なのが嫌だったんです」" },
+        { type: "message1", image: "test.png", name: "たぬき", text: "「そんなこと言ったって...父親譲りだから！」" },
+        { type: "message1", image: "test.png", name: "ひよこ", text: "「ごめんなさい！これからは一緒に遊ぼう！」" },
+        { type: "message1", image: "test.png", name: "たぬき", text: "「いいよ！」" },
+        { type: "message1", image: "test.png", name: "猫", text: "「許してくれるの！？こんな僕たちを！？」" },
+        { type: "message1", image: "test.png", name: "解説", text: "こんなわけで３匹はこれからも幸せに暮らしましたとさ。おしまいおしまい。" },
+        {
+            type: "end", music: "end",
+            path: "prologue.mp3",
+            text: "\n\n\n企画\nたぬきの運命製作委員会\n\nシナリオ\nK.M.\nY.H.\n\nプログラム\nK.S.\n\n作画\nY.H.\n\n音楽\nK.S.\n\n\n\n\n\n\n\nThank you for playing!"
+        },
         { label: "jyouhinmushu" },
         { type: "message1", image: "test.png", name: "たぬき", text: "上品ムッシュになって上品マダムと暮らす！" },
         { type: "message1", image: "test.png", name: "上品マダム", text: "「あらぁーこれからよろしくね！上品ム...ってボタンどっちだっけ！？」" },
